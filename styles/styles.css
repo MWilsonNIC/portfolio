@@ -4,4 +4,5 @@
 /* CONTAINERS */
 .section__wrapper {
   max-width: clamp(400px, 90%, 1024px);
+  margin-inline: auto;
 }
