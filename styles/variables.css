@@ -11,7 +11,7 @@
   --color-grey-900: oklch(15% 0.02 260);
 
   /* TEXT */
-  --body-font: ;
+  --body-font: "Atkinson Hyperlegible", sans-serif;
 
   /* SPACING */
   --ratio: 1.5; /* ratio */
