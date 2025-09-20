@@ -4,4 +4,5 @@ h1 {
   padding-block-end: var(--s1);
   text-align: center;
   color: var(--color-grey-600);
+  letter-spacing: 0.1rem;
 }

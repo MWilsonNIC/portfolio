@@ -24,6 +24,9 @@ nav {
   text-decoration: none;
   color: var(--color-grey-600);
   font-family: var(--body-font);
+}
+
+.navbar li {
   font-weight: 700;
 }
 
