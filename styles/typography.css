@@ -1,0 +1,5 @@
+h1 {
+  font-family: var(--body-font);
+  padding-block-start: var(--s3);
+  text-align: center;
+}
