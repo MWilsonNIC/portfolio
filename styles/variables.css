@@ -1,14 +1,14 @@
 :root {
   /* COLOURS */
-  --color-grey-100: oklch(95% 0.02 260);
-  --color-grey-200: oklch(85% 0.02 260);
-  --color-grey-300: oklch(75% 0.02 260);
-  --color-grey-400: oklch(65% 0.02 260);
-  --color-grey-500: oklch(55% 0.02 260);
-  --color-grey-600: oklch(45% 0.02 260);
-  --color-grey-700: oklch(35% 0.02 260);
-  --color-grey-800: oklch(25% 0.02 260);
-  --color-grey-900: oklch(15% 0.02 260);
+  --color-grey-100: oklch(95% 0.02 75);
+  --color-grey-200: oklch(85% 0.02 75);
+  --color-grey-300: oklch(75% 0.02 75);
+  --color-grey-400: oklch(65% 0.02 75);
+  --color-grey-500: oklch(55% 0.02 75);
+  --color-grey-600: oklch(45% 0.02 75);
+  --color-grey-700: oklch(35% 0.02 75);
+  --color-grey-800: oklch(25% 0.02 75);
+  --color-grey-900: oklch(15% 0.02 75);
 
   /* TEXT */
   --body-font: "Atkinson Hyperlegible", sans-serif;
