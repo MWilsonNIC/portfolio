@@ -1,21 +1,35 @@
 :root {
---ratio: 1.5; /* ratio */
+  /* COLOURS */
+  --color-grey-100: oklch(95% 0.02 260);
+  --color-grey-200: oklch(85% 0.02 260);
+  --color-grey-300: oklch(75% 0.02 260);
+  --color-grey-400: oklch(65% 0.02 260);
+  --color-grey-500: oklch(55% 0.02 260);
+  --color-grey-600: oklch(45% 0.02 260);
+  --color-grey-700: oklch(35% 0.02 260);
+  --color-grey-800: oklch(25% 0.02 260);
+  --color-grey-900: oklch(15% 0.02 260);
 
---s0: 1rem; /* base unit */
+  /* TEXT */
+  --body-font: ;
 
---s-5: calc(var(--s-4) / var(--ratio)); /* ≈ 0.13rem */
---s-4: calc(var(--s-3) / var(--ratio)); /* ≈ 0.2rem */
---s-3: calc(var(--s-2) / var(--ratio)); /* ≈ 0.3rem */
---s-2: calc(var(--s-1) / var(--ratio)); /* ≈ 0.44rem */
---s-1: calc(var(--s0) / var(--ratio)); /* ≈ 0.66rem */
+  /* SPACING */
+  --ratio: 1.5; /* ratio */
 
---s1: calc(var(--s0) * var(--ratio)); /* 1.5rem */
---s2: calc(var(--s1) * var(--ratio)); /* 2.25rem */
---s3: calc(var(--s2) * var(--ratio)); /* 3.375rem */
---s4: calc(var(--s3) * var(--ratio)); /* 5.063rem */
---s5: calc(var(--s4) * var(--ratio)); /* 7.594rem */
---s6: calc(var(--s5) * var(--ratio)); /* 11.39rem */
---s7: calc(var(--s6) * var(--ratio)); /* 17.09rem */
---s8: calc(var(--s7) * var(--ratio)); /* 25.63rem */
+  --s0: 1rem; /* base unit */
+
+  --s-5: calc(var(--s-4) / var(--ratio)); /* ≈ 0.13rem */
+  --s-4: calc(var(--s-3) / var(--ratio)); /* ≈ 0.2rem */
+  --s-3: calc(var(--s-2) / var(--ratio)); /* ≈ 0.3rem */
+  --s-2: calc(var(--s-1) / var(--ratio)); /* ≈ 0.44rem */
+  --s-1: calc(var(--s0) / var(--ratio)); /* ≈ 0.66rem */
+
+  --s1: calc(var(--s0) * var(--ratio)); /* 1.5rem */
+  --s2: calc(var(--s1) * var(--ratio)); /* 2.25rem */
+  --s3: calc(var(--s2) * var(--ratio)); /* 3.375rem */
+  --s4: calc(var(--s3) * var(--ratio)); /* 5.063rem */
+  --s5: calc(var(--s4) * var(--ratio)); /* 7.594rem */
+  --s6: calc(var(--s5) * var(--ratio)); /* 11.39rem */
+  --s7: calc(var(--s6) * var(--ratio)); /* 17.09rem */
+  --s8: calc(var(--s7) * var(--ratio)); /* 25.63rem */
 }
-
