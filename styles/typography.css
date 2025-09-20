@@ -1,5 +1,7 @@
 h1 {
   font-family: var(--body-font);
   padding-block-start: var(--s3);
+  padding-block-end: var(--s1);
   text-align: center;
+  color: var(--color-grey-600);
 }

@@ -7,3 +7,26 @@
   max-width: clamp(400px, 90%, 1024px);
   margin-inline: auto;
 }
+
+nav {
+  border-block-end: solid 2px;
+  padding-block-end: var(--s3);
+  color: var(--color-grey-400);
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: var(--s2);
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--color-grey-600);
+  font-family: var(--body-font);
+  font-weight: 700;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
