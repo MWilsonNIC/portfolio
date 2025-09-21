@@ -2,6 +2,10 @@
 @import "variables.css";
 @import "typography.css";
 
+.test {
+  outline: solid red;
+}
+
 /* CONTAINERS */
 .section__wrapper {
   max-width: clamp(400px, 90%, 1260px);
@@ -45,6 +49,11 @@ main > section {
   border-inline-end: solid var(--color-grey-400) 2px;
 }
 
-/* .test {
-  outline: solid red;
-} */
+main > section:last-child {
+  border-inline-end: none;
+}
+
+.col {
+  display: grid;
+  gap: 1rem;
+}
