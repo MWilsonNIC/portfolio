@@ -40,7 +40,8 @@ nav {
 
 main {
   display: grid;
-  grid-auto-flow: column;
+  /* grid-auto-flow: column; */
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
   gap: 1.5rem;
   padding-block-start: 2rem;
 }
@@ -55,5 +56,6 @@ main > section:last-child {
 
 .col {
   display: grid;
+  /* min-inline-size: 15rem; */
   gap: 1rem;
 }
