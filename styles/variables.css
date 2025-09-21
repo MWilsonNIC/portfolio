@@ -11,6 +11,22 @@
   --color-grey-800: oklch(25% 0.02 75);
   --color-grey-900: oklch(15% 0.02 75);
 
+  --red-500: oklch(0.7 0.2 28);
+  --red-600: oklch(0.6 0.2 28);
+  --red-700: oklch(0.5 0.2 28);
+
+  --orange-500: oklch(0.7 0.15 55);
+  --orange-600: oklch(0.6 0.15 55);
+  --orange-700: oklch(0.5 0.15 55);
+
+  --yellow-500: oklch(0.9 0.1 90);
+  --yellow-600: oklch(0.8 0.1 90);
+  --yellow-700: oklch(0.7 0.1 90);
+
+  --green-500: oklch(0.9 0.1 115);
+  --green-600: oklch(0.8 0.1 115);
+  --green-700: oklch(0.7 0.1 115);
+
   /* TEXT */
   --body-font: "Atkinson Hyperlegible", sans-serif;
 
