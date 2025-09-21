@@ -4,12 +4,12 @@
 
 /* CONTAINERS */
 .section__wrapper {
-  max-width: clamp(400px, 90%, 1024px);
+  max-width: clamp(400px, 90%, 1260px);
   margin-inline: auto;
 }
 
 nav {
-  border-block-end: solid 2px;
+  border-block-end: solid 2px var(--color-grey-400);
   padding-block-end: var(--s3);
   color: var(--color-grey-400);
 }
@@ -33,3 +33,18 @@ nav {
 .navbar a:hover {
   text-decoration: underline;
 }
+
+main {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 1.5rem;
+  padding-block-start: 2rem;
+}
+
+main > section {
+  border-inline-end: solid var(--color-grey-400) 2px;
+}
+
+/* .test {
+  outline: solid red;
+} */
