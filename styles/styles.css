@@ -2,9 +2,9 @@
 @import "variables.css";
 @import "typography.css";
 
-.test {
+/* .test {
   outline: solid red;
-}
+} */
 
 /* CONTAINERS */
 .section__wrapper {
@@ -40,22 +40,45 @@ nav {
 
 main {
   display: grid;
-  /* grid-auto-flow: column; */
   grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
   gap: 1.5rem;
   padding-block-start: 2rem;
+  container-type: inline-size;
 }
 
 main > section {
-  border-inline-end: solid var(--color-grey-400) 2px;
+  border-inline-end: 2px solid var(--color-grey-300);
 }
 
-main > section:last-child {
-  border-inline-end: none;
+/* 1 column: no vertical borders */
+@container (max-width: 31.4999rem) {
+  main > section {
+    border-inline-end: none;
+  }
+}
+
+/* 2 columns */
+@container (min-width: 31.5rem) and (max-width: 47.9999rem) {
+  main > section:nth-child(2n) {
+    border-inline-end: none;
+  }
+}
+
+/* 3 columns */
+@container (min-width: 48rem) and (max-width: 64.4999rem) {
+  main > section:nth-child(3n) {
+    border-inline-end: none;
+  }
+}
+
+/* 4 or more columns */
+@container (min-width: 64.5rem) {
+  main > section:nth-child(4n) {
+    border-inline-end: none;
+  }
 }
 
 .col {
   display: grid;
-  /* min-inline-size: 15rem; */
   gap: 1rem;
 }

@@ -1,5 +1,6 @@
 :root {
   /* COLOURS */
+  --color-grey-000: oklch(100% 0.02 75);
   --color-grey-100: oklch(95% 0.02 75);
   --color-grey-200: oklch(85% 0.02 75);
   --color-grey-300: oklch(75% 0.02 75);
